@@ -32,7 +32,7 @@ def select_unit(prompt, allow_exit=False):
     units = list(UNIT_TO_METERS)
 
     while True:
-        print(f"\n{prompt}")
+        print(f"{prompt}")
         for index in range(len(units)):
             print(f"{index + 1}. {units[index].title()}")
 
@@ -49,7 +49,7 @@ def select_unit(prompt, allow_exit=False):
 
 def main():
     while True:
-        print("\nUnit Converter")
+        print("Unit Converter")
         from_unit = select_unit("Select the unit to convert from", allow_exit=True)
         if from_unit is None:
             print("Goodbye!")
