@@ -42,9 +42,10 @@ def select_unit(prompt, allow_exit=False):
         choice = input("Choose a unit: ")
         if allow_exit and choice == str(len(units) + 1):
             return None
-        if choice.isdigit() and 1 <= int(choice) <= len(units):
+        elif choice.isdigit() and 1 <= int(choice) <= len(units):
             return units[int(choice) - 1]
-        print("Invalid choice. Please select one of the listed options.")
+        else:
+            print("Invalid choice. Please select one of the listed options.")
 
 
 def main():
